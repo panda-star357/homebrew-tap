@@ -17,8 +17,7 @@ cask "poement" do
 
   app "Poement.app"
 
-  uninstall launchctl: "com.piankeshi.desktop",
-            quit:      "com.piankeshi.desktop"
+  uninstall quit: "com.piankeshi.desktop"
 
   zap trash: [
     "~/Library/Application Support/PianKeShi",
