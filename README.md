@@ -4,7 +4,10 @@ Homebrew Cask for [Poement · 片刻 · 诗](https://github.com/panda-star357/po
 
 ## Install
 
+Homebrew 7 requires trusting this third-party tap once:
+
 ```bash
+brew trust --cask panda-star357/tap/poement
 brew install --cask panda-star357/tap/poement
 ```
 
