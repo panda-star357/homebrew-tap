@@ -1,6 +1,6 @@
 cask "poement" do
-  version "1.7.1"
-  sha256 "06e37e70bb69ea3d69457c5dbc7290cbccf8430bb8a47d57e0bc85497c2fbced"
+  version "1.7.2"
+  sha256 "ce562f7cf7e5fffa66e888e8933e6c2129e2b991fd5b4e65943a551133bc7ba8"
 
   url "https://github.com/panda-star357/poement/releases/download/v#{version}/Poement-macos-universal.dmg"
   name "Poement"
